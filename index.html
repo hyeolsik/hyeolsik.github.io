@@ -13,7 +13,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#1c0a1f">
+<meta name="theme-color" content="#12182c">
 <!-- 홈 화면에 추가하면 주소창 없이 전체화면으로 실행(안드로이드 manifest, 아이폰 apple-*) -->
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="혈식왕">
@@ -24,10 +24,10 @@
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:#1c0a1f;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
-#c{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;display:block;background:#1c0a1f;outline:none}
-#load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;color:#f3e6c8;font:600 18px/1.4 system-ui,sans-serif;background:#1c0a1f url(title.webp) center/cover;transition:opacity .4s}
-#logo{width:min(78vw,360px);height:auto}
+html,body{margin:0;height:100%;background:#12182c;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
+#c{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;display:block;background:#12182c;outline:none}
+#load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;color:#f3e6c8;font:600 18px/1.4 system-ui,sans-serif;background:#12182c;transition:opacity .4s}
+#logo{width:min(46vw,200px);height:auto}
 .hsbox::placeholder{color:rgba(255,255,255,.5)}
 .bar{width:min(70vw,320px);height:18px;border:3px solid #2b1a2e;border-radius:12px;padding:2px;background:#4a1830;overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(#ff7a8c,#c4163a);border-radius:8px;transition:width .2s}
@@ -37,7 +37,7 @@ html,body{margin:0;height:100%;background:#1c0a1f;overflow:hidden;touch-action:n
 </head>
 <body>
 <canvas id="c" tabindex="-1"></canvas>
-<div id="load"><img id="logo" src="logo.webp" alt="혈식왕"><div class="bar"><i id="fill"></i></div><div id="msg">게임을 불러오는 중… 처음 한 번은 조금 걸려요</div><div id="fsHint"></div></div>
+<div id="load"><img id="logo" src="studio.webp" alt="치이라이 게임즈"><div class="bar"><i id="fill"></i></div><div id="msg">게임을 불러오는 중… 처음 한 번은 조금 걸려요</div><div id="fsHint"></div></div>
 <script>
 // 자동 전체화면. 브라우저는 사용자 동작 없이 전체화면을 허용하지 않으므로 첫 터치/클릭 때 전체화면으로 전환.
 // 모바일은 전체화면이 풀리면(뒤로 가기 등) 다음 터치 때 다시 전체화면. PC는 첫 클릭 한 번만(ESC로 나가면 그대로 둠).
